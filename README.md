@@ -1,0 +1,3 @@
+# ReinforcementMaze
+
+**ReinforcementMaze** is a Python project that implements a **Q-Learning** algorithm to solve a maze pathfinding problem. The maze is defined by a fixed matrix with obstacles, a start position, and a goal position. The agent learns to navigate from start to goal using reinforcement learning, with visualization provided by *Pygame* and performance analysis via *Matplotlib*. The optimal path is printed to the console after training.
